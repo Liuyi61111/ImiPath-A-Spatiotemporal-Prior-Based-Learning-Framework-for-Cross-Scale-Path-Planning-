@@ -38,9 +38,6 @@ The main files and folders in this repository are organized as follows:
 - **ExperimentalResultsonMagneticMicrorobotPlatform...**  
   Experimental video demonstrating the results on the magnetic microrobot platform.
 
-- **Supplementary_ImiPath.pdf**  
-  Supplementary material for the paper.
-
 - **train_multi.py**  
   Main training script for model training.
 
